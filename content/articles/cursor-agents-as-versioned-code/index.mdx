@@ -1,0 +1,134 @@
+---
+slug: cursor-agents-as-versioned-code
+title: "Cursor Agent SDK가 반복 업무 에이전트를 코드 프로젝트로 두는 방식"
+summary: "2026년 10월 20일 Rustam Lalkaka는 Cursor Agent SDK를 공개했습니다. 반복 업무 에이전트를 Markdown 지침, TypeScript 도구, 평가가 있는 프로젝트로 두고 배포하거나 자체 인프라에서 돌립니다."
+category: trends
+people: [rustam-lalkaka]
+tags: ["cursor", "agent-sdk", "evals", "code-review"]
+difficulty: practical
+brief:
+  what: "2026년 10월 20일 Rustam Lalkaka는 반복 업무 에이전트를 코드 프로젝트로 정의하는 Agent SDK를 공개했습니다."
+  why: "팀마다 다른 절차를 채팅 프롬프트에만 두면 버전 관리와 평가 없이 그 절차가 남습니다."
+  action: "키트는 반복 업무 하나의 자리를 보고서로 고르고, 프로젝트 생성은 공식 create-agent 스킬에 맡깁니다."
+apply:
+  goal: "반복 업무 하나를 대시보드 프롬프트와 Agent SDK 중 어디로 둘지 보고서로 남깁니다."
+  changes:
+    - "`docs/agent-sdk-candidate.md`에 반복 업무 하나, Automations·Grok Bot·Agent SDK 중 선택과 이유, SDK를 고르면 레이아웃 문서의 파일 역할과 replay 명령 이름, create-agent 스킬 경로와 문서 URL (`docs/`가 없으면 생성, 같은 이름이면 다른 이름)"
+    - "사용자가 이미 있는 런북 한 파일을 지정하면 그 파일에 보고서 경로 한 줄만 덧붙입니다. 지정하지 않으면 보고서만 둡니다."
+  doesNotDo:
+    - "`bot/`·`evals/`를 만들거나 `npm install`, `agent-sdk init`·`dev`·`deploy`, 배포, 푸시를 하지 않습니다. 프로젝트 생성은 공식 create-agent 스킬에 남깁니다."
+    - "검증 명령을 CLAUDE.md나 AGENTS.md에 덧붙이지 않습니다. 애플리케이션 코드는 바꾸지 않습니다."
+    - "비밀 값을 출력하지 않고, replay로 웹훅을 실제로 보내거나 유료 호출을 하지 않습니다."
+  fitsWhen: "PR 리뷰, 사고 조사, 규정 준수처럼 반복되는 절차가 채팅 프롬프트나 긴 지침 파일에 있는 프로젝트"
+  time: "15~30분"
+tryIt: "이 레포에서 PR 리뷰, 사고 조사, 규정 준수처럼 반복되는 절차가 적힌 파일 경로를 표로 정리해줘. 각 절차를 '대시보드 프롬프트로 충분'과 'Agent SDK 후보'로 나누고, bot/ 또는 evals/가 있으면 표시해. 키와 토큰 값은 출력하지 마. 후보가 있으면 '키트 권장', 없으면 '당장 불필요'. 읽기만 하고 아무 파일도 바꾸지 마."
+draft: false
+publishedAt: 2026-11-29
+keyIdeas:
+  - "가장 쓸모 있는 에이전트는 팀의 일하는 방식에 맞춰져 있고, 그동안은 남의 워크플로용 제품을 들이거나 처음부터 만들어야 했습니다."
+  - "Agent SDK에서 지침은 Markdown, 도구는 TypeScript이고, 외부 연결과 평가와 함께 버전 관리와 리뷰를 거칩니다."
+  - "Cursor 한 팀은 kb-reviewer를 약 하루에 만들어 메인 코드베이스의 모든 PR에서 기록된 교훈과 어긋나는 변경을 표시합니다."
+  - "10월 20일 글은 평가와 이벤트 리플레이를 기본 지원한다고 했습니다. CLI 문서의 replay는 PR이나 사고를 웹훅 형태의 이벤트나 픽스처로 바꿉니다."
+  - "개요 문서는 Cursor Automations, Grok Bot, Agent SDK를 정의하는 자리와 실행 장소로 나눕니다."
+sources:
+  - id: cursor-agent-sdk
+    title: "Introducing the Agent SDK"
+    url: https://cursor.com/blog/agent-sdk
+    author: Rustam Lalkaka
+    kind: blog
+    publishedAt: 2026-10-20
+    dateNote: "글 상단의 Oct 20, 2026과 byline Rustam Lalkaka를 확인했습니다. product, 5 min read."
+  - id: cursor-agent-sdk-docs
+    title: "Agent SDK"
+    url: https://cursor.com/docs/agent-sdk
+    author: Cursor
+    kind: blog
+    accessedAt: 2026-11-29
+    dateNote: "게시일이 없는 공식 문서입니다. 2026년 11월 29일에 읽었습니다. 패키지 이름, Automations·Grok Bot·Agent SDK 비교, create-agent 스킬 경로, 하네스가 돌리는 제품 이름의 근거로만 썼습니다."
+  - id: cursor-agent-sdk-layout
+    title: "Project layout"
+    url: https://cursor.com/docs/agent-sdk/reference/project-layout
+    author: Cursor
+    kind: blog
+    accessedAt: 2026-11-29
+    dateNote: "게시일이 없는 공식 문서입니다. 2026년 11월 29일에 읽었습니다. bot/와 evals/의 파일 역할 근거로만 썼습니다."
+  - id: cursor-agent-sdk-cli
+    title: "Agent SDK CLI"
+    url: https://cursor.com/docs/agent-sdk/reference/cli
+    author: Cursor
+    kind: blog
+    accessedAt: 2026-11-29
+    dateNote: "게시일이 없는 공식 문서입니다. 2026년 11월 29일에 읽었습니다. github·gitlab·bitbucket·pagerduty replay 명령의 근거로만 썼습니다."
+  - id: cursor-agent-sdk-evals
+    title: "Evals"
+    url: https://cursor.com/docs/agent-sdk/evals
+    author: Cursor
+    kind: blog
+    accessedAt: 2026-11-29
+    dateNote: "게시일이 없는 공식 문서입니다. 2026년 11월 29일에 읽었습니다. 평가가 고정 입력을 실제 에이전트에 보낸다는 설명과, GitHub replay로 픽스처를 남기는 예의 근거로만 썼습니다."
+  - id: cursor-agent-sdk-changelog
+    title: "Agent SDK changelog"
+    url: https://cursor.com/docs/agent-sdk/changelog
+    author: Cursor
+    kind: blog
+    publishedAt: 2026-10-25
+    dateNote: "0.3.0 항목의 날짜(2026-10-25)와 'GA Release' 표기를 확인했습니다. 같은 페이지의 더 나중 항목은 이 기사가 인용하지 않습니다."
+---
+
+2026년 10월, Cursor 한 팀의 지식 기반은 크고 빨리 늘어나고 있었습니다. 팀은 모든 PR을 그 안의 교훈과 대조하고 싶었습니다. 코드가 바뀌어도 예전에 적어 둔 결정이 남게 하려는 이유였습니다. 10월 20일 Rustam Lalkaka의 글에서 이 팀은 Agent SDK로 kb-reviewer를 약 하루에 만들었습니다. 그 에이전트는 메인 코드베이스의 모든 PR에서 돕니다. 기록된 교훈과 어긋나는 변경을 표시합니다. 지적마다 근거 노트를 인용하고, 엔지니어에게 그 차이를 맞추라고 권합니다.
+
+## 빌리거나 처음부터 만든다
+
+Lalkaka는 이 소개 글의 저자입니다. 맞춤 에이전트가 어디에 막히는지를 두 문장으로 적습니다.
+
+<Quote source="cursor-agent-sdk">
+The most useful agents are tailored to how a particular team operates. Until now, building one has generally meant adopting a product designed around someone else's workflow or starting from scratch.
+</Quote>
+
+쓸모 있는 에이전트는 그 팀이 일하는 방식에 맞춰져 있습니다. 만드는 쪽은 남의 워크플로용 제품을 들이거나, 처음부터 직접 짜는 편이었습니다.
+
+반복되는 일은 PR 리뷰, 규정 준수 워크플로, 사고 조사입니다. 에이전트는 팀이 이미 일하는 자리에 연결되고, 관련 이벤트가 오면 움직입니다. 코드 리뷰라면 GitHub, GitLab, Bitbucket의 PR 이벤트에 응답할 수 있습니다. 변경의 위험을 가늠하고, 담당 팀에 넘기고, 정책을 충족하는 변경은 승인합니다.
+
+일이 더 복잡해지면 도구와 세션을 따로 가진 전문 에이전트에 맡길 수 있습니다. 하나의 일을 병렬 <Term id="subagent">서브에이전트</Term>로 나눌 수도 있습니다. 맞춤을 프롬프트 한 장에 남길지, 그다음이 문제입니다.
+
+## 지침과 도구는 리뷰되는 파일이다
+
+Agent SDK는 Cursor가 Bugbot, Security Reviewer, Rollouts 같은 관리형 에이전트를 만들 때 쓰는 프레임워크입니다. 에이전트는 작은 소프트웨어 프로젝트로 구성됩니다. 지침, 도구를 위한 코드, 바깥 서비스 연결, 평가가 나란히 있습니다. 프롬프트는 Markdown이고, 도구는 TypeScript 함수입니다. 전부 코드이므로 변경은 나머지 소프트웨어와 같은 버전 관리와 리뷰를 거칩니다.
+
+개요 문서는 이 행동을 Markdown과 TypeScript 폴더로 정의합니다. 그 폴더를 돌리는 <Term id="agent-harness">하네스</Term>가 Bugbot, Security Review, Approval Bot, Rollouts를 담당한다고 적습니다. 10월 20일 글의 이름은 Security Reviewer이고, Approval Bot은 그 글에 없습니다.
+
+레이아웃 문서는 에이전트 파일을 `bot/` 아래에 두고, 평가는 그 옆 `evals/`에 둡니다. 루트 에이전트의 `instructions.md`는 항상 적용되는 시스템 프롬프트로 필수입니다. 도구는 `bot/tools/`의 TypeScript 파일이고, <Term id="mcp">MCP</Term> 연결은 `bot/mcp-connections/`의 TypeScript 파일입니다.
+
+10월 20일 글의 시작 예제는 `@cursor/agent-sdk`에서 `defineAgent`를 가져옵니다. 개요의 설치 명령은 `@grok/agent-sdk`이고, 문서는 이 패키지가 이전에 `@cursor/bdk`였다고 적습니다. 두 이름이 같은 패키지의 개명인지는 두 출처 모두 말하지 않습니다.
+
+## 과거 이벤트를 다시 넣는다
+
+파일로 남기면 리뷰는 됩니다. 기대한 대로 도는지는 평가가 맡습니다. 10월 20일 글은 평가와 이벤트 리플레이를 기본으로 둔다고 했습니다. 중요한 워크플로가 기대한 대로 실행되는지 보면서 빨리 만들려는 장치입니다. PGA Tour는 이 SDK로 소프트웨어 개발 팩토리를 돌리고, 평가가 그 속도를 받친다고 글은 적습니다.
+
+<Quote source="cursor-agent-sdk">
+The Agent SDK has enabled PGA to build every component of our software factory on Cursor's infrastructure. It provides the flexibility we need to build agents that drive our development process. And built-in support for evals allows us to quickly iterate on new ideas and optimize existing capabilities reliably.
+</Quote>
+
+Michael Gyarmathy의 직함은 PGA America의 Principal Engineer입니다. 인용은 PGA의 소프트웨어 팩토리를 Cursor 인프라 위에 둔다는 내용입니다. 이어지는 문장은 그 평가로 새 아이디어와 기존 기능을 빨리 다듬는다는 내용입니다. 인용 바로 앞 산문은 PGA Tour가 이 SDK로 그 팩토리를 돌린다는 문장입니다.
+
+10월 20일 글은 리플레이 명령의 이름을 적지 않습니다. CLI 문서의 `agent-sdk github replay`는 읽을 수 있는 PR로 웹훅 형태의 이벤트를 만들어 채널에 보냅니다. 드라이런은 보내지 않고 출력하고, 픽스처 디렉터리를 주면 그 이벤트를 파일로도 남깁니다. GitLab, Bitbucket, PagerDuty에도 replay 명령이 있습니다. 평가 가이드는 이렇게 남긴 GitHub 픽스처를 평가 입력으로 쓰는 예를 둡니다. 평가는 고정된 입력을 실제 에이전트에 보내, 어떤 도구가 돌았는지와 답의 모양을 봅니다.
+
+## 명령 하나로 띄우거나 프로세스 하나로 남긴다
+
+평가는 로컬에서 반복할 수 있습니다. 팀이 그 에이전트를 쓰려면 프로세스를 어디에 둘지 정해야 합니다. 준비가 되면 프로젝트 디렉터리에서 `agent-sdk deploy`를 실행합니다. 글은 이 명령이 에이전트를 빌드하고 URL을 부여한 뒤 Cursor 인프라에서 시작한다고 했습니다. 비밀 값과 외부 통합은 대시보드에서 관리합니다. 로그, 평가, 플레이그라운드는 로컬에서 쓰던 것을 그대로 씁니다.
+
+자기 인프라에 둘 수도 있습니다. 에이전트 하나는 Node 프로세스 하나이고, 컨테이너로 묶을 수 있습니다.
+
+## 대시보드에 둘지 코드에 둘지
+
+자기 인프라의 프로세스가 모든 반복 업무의 답은 아닙니다. 개요의 비교 표는 정의하는 자리가 다를 때 제품을 나눕니다. Cursor Automations는 대시보드에서 프롬프트, 모델, 트리거를 정합니다. 실행은 Cursor가 맡습니다. 일정이나 이벤트 트리거에 맞는 일에 고릅니다. Grok Bot은 앱에서 지침, 스킬, 연결 도구를 정합니다. 코드를 쓰지 않고 에이전트를 설정해 대화할 때 고르며, 실행은 Cursor가 맡습니다.
+
+Agent SDK는 버전 관리되는 Markdown과 TypeScript 프로젝트입니다. 모델의 판단 주위에 코드가 필요할 때 고릅니다. 그 코드는 버전 관리하고, 리뷰하고, 테스트하고, hillclimb(결과를 보고 다시 다듬기)합니다. 실행은 Cursor 호스팅이거나 자기 인프라입니다.
+
+시작 안내는 코딩 에이전트에게 `@grok/agent-sdk`에 들어 있는 create-agent 스킬을 따르게 합니다. 배포와 푸시는 사용자가 요청하기 전에 하지 말라고 적혀 있습니다.
+
+<KeyIdea title="약 하루는 선택 기준이 아니다">
+kb-reviewer의 약 하루와 모든 PR 적용은 Cursor가 자기 팀을 소개한 말입니다. 재현 실험 수치는 글에 없습니다. 소개 글은 10월 20일에 일반 제공이라고 했습니다. 변경 기록 0.3.0은 2026년 10월 25일 GA Release입니다.
+</KeyIdea>
+
+대시보드의 프롬프트와 트리거로 충분한 반복 업무는 무엇인가. 지침과 도구와 평가를 리뷰되는 파일로 둬야 하는 것은 또 무엇인가.

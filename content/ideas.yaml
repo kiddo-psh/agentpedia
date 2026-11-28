@@ -25,20 +25,6 @@
   confidence: high
   status: idea
   note: 원문에 AGENTS.md 검증 예시가 나오지만 do-context-files-help와 겹치지 않게 maintenance workflow에 집중한다.
-- slug: cursor-agents-as-versioned-code
-  topic: Cursor는 반복 업무용 에이전트를 대화 프롬프트가 아니라 버전 관리되는 소프트웨어 프로젝트로 만들기 시작했다
-  category: startup
-  people:
-    - Rustam Lalkaka (Cursor, Agent SDK 소개 글 저자)
-  sources:
-    - https://cursor.com/blog/agent-sdk
-  publishedAt: 2026-10-20
-  sourceKind: blog
-  tension: 팀 자동화는 범용 에이전트에게 프롬프트를 잘 쓰는 문제라는 접근과 달리, Cursor는 instructions·tools·connections·evals를 코드와 함께 버전 관리하고 event replay로 검증하는 방식을 제품화했다.
-  kitIdea: PR review나 incident triage 하나를 골라 Markdown instruction, TypeScript tool, trigger, eval fixture를 한 디렉터리에 두고 과거 이벤트를 replay하는 CI를 붙인다.
-  primaryVerified: true
-  confidence: high
-  status: idea
 - slug: cursor-incident-credential-chain-followup
   topic: Cursor 11월 후속 보고는 악성 Claude Code 확장 사건의 시작점이 확장 스토어가 아니라 외부 벤더 키와 에이전트 trace였다고 밝혔다
   category: security
