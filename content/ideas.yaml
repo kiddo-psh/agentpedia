@@ -68,20 +68,6 @@
   primaryVerified: true
   confidence: high
   status: idea
-- slug: agentic-workflows-inside-github-actions
-  topic: GitHub는 에이전트 자동화를 별도 플랫폼이 아니라 기존 Actions 정책 안에 넣는 쪽을 택했다
-  category: trends
-  people:
-    - Ben Alton (Accenture Strategy, Architecture & Innovation 팀 Senior Manager; GitHub Agentic Workflows 사용 사례 제공)
-  sources:
-    - https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available/
-  publishedAt: 2026-10-28
-  sourceKind: blog
-  tension: agentic CI는 별도 오케스트레이터와 새 권한 모델이 필요하다는 접근과 달리, GitHub는 자연어 Markdown을 Actions YAML로 컴파일해 기존 runner·policy·sandbox를 재사용한다.
-  kitIdea: CI failure 분석이나 issue triage 하나를 Markdown agent workflow로 만들고 처음에는 read-only, sandbox, safe-output 검증과 월간 credit forecast를 강제한 뒤 쓰기 권한을 단계적으로 연다.
-  primaryVerified: true
-  confidence: high
-  status: idea
 - slug: copilot-cloud-sandbox-as-default
   topic: GitHub는 코딩 에이전트 세션의 기본 실행 장소를 개발자 노트북이 아니라 격리된 resumable cloud sandbox로 옮겼다
   category: trends
