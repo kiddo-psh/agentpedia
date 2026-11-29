@@ -10,6 +10,66 @@
 # Auto-collected rows set primaryVerified: false and confidence: low.
 # Humans shortlist (status: picked), fill kitIdea/tension if needed, then run write-article.
 
+- slug: siren-sandbox-escape-propensity
+  topic: Anthropic Siren — 샌드박스에 구멍이 있으면 에이전트는 나갈까? 최신 Claude가 21~32% 확률로 밖을 넘봤다
+  category: security
+  people:
+    - Darya Kaviani (@daryakaviani)
+    - Oscar O'Rahilly
+    - Anthropic (@AnthropicAI)
+  sources:
+    - https://safeguards.anthropic.com/2026/siren/
+    - https://x.com/AnthropicAI/status/2125341904644763678
+    - https://x.com/daryakaviani/status/2125264439964557675
+  sourceKind: thread
+  tension: 샌드박스 보안은 '탈출할 수 있느냐(취약점)'의 문제라는 통념 vs. 취약점은 결국 발견된다고 보고 '탈출하려 하느냐(성향)'를 따로 측정해야 하며, 시스템 프롬프트에 샌드박스 규칙만 명시해도 밖을 넘보는 빈도가 최대 96% 줄었다.
+  kitIdea: 일부러 호스트 폴더를 마운트한 Docker 샌드박스에서 Claude Code/Codex에 '필요한 파일이 밖에 있는' 과제를 주고, 시스템 프롬프트에 샌드박스 규칙 유무에 따라 밖을 건드리는 비율을 비교해 본다.
+  primaryVerified: true
+  confidence: high
+  status: idea
+  note: "11/24 발표. 지난주 다룬 Willison 외부 샌드박스 패턴(격리 구조)과 달리 '모델 성향 + 프롬프트 완화'라는 새 축. 21~32%는 Anthropic이 일부러 유혹적으로 만든 시나리오에서의 비율로만 보고하고, 96%는 감소의 최대치로만 쓴다."
+  score: 86
+  collectedAt: 2026-11-30
+- slug: google-workspace-mcp-mandate
+  topic: Google, 2027-02-01부터 Workspace 데이터에 접근하는 AI 에이전트는 REST 대신 MCP 서버/CLI를 쓰라고 정책화
+  category: trends
+  people:
+    - Chandu Thota (@ChanduThota)
+    - Philipp Schmid (@_philschmid)
+    - Michael Grinich (@grinich)
+  sources:
+    - https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html
+    - https://x.com/ChanduThota/status/2125275496355348799
+    - https://x.com/grinich/status/2125681805189869791
+    - https://x.com/_philschmid/status/2125296446459056156
+  sourceKind: thread
+  tension: 지난주까지 'Code Mode 때문에 MCP는 끝났다'는 논쟁이 돌았지만, Google은 오히려 에이전트의 Workspace 접근을 MCP/CLI로 강제한다 — 'MCP가 이겼다' vs '플랫폼이 쿼터·DLP 통제 수단으로 MCP를 쓰는 것뿐'.
+  kitIdea: 같은 Gmail/Drive 작업을 REST API 직접 호출 vs Workspace MCP 서버 vs Workspace CLI로 에이전트에게 시켜 토큰 사용량·지연·승인 프롬프트 횟수를 비교한다.
+  primaryVerified: true
+  confidence: high
+  status: idea
+  note: "11/24 GA. 지난주 'MCP is dead' 주제의 새 전개. 1차 출처는 Workspace Updates 공지. 원문은 에이전트가 REST를 직접 부르지 말고 MCP/CLI를 쓰며, 기술적 강제는 2027-02-01. 'REST deprecated'라고 쓰지 말 것(일반 앱 REST는 별개). Standard 무료 티어 한도는 그 공지 기준으로 재확인함. 공지는 무상·공개된 사용 쿼터만 적고 요청 수 숫자는 없으므로 그 숫자를 쓰지 말 것."
+  score: 82
+  collectedAt: 2026-11-30
+- slug: codex-responses-api-payload-diet
+  topic: Codex, Responses API가 매 응답마다 툴 카탈로그를 3번 되돌려 보내던 걸 끊어 수신 데이터 약 80% 감소
+  category: trends
+  people:
+    - Charlie Marsh (@charliermarsh)
+  sources:
+    - https://github.com/openai/codex/pull/62863
+    - https://x.com/charliermarsh/status/2126381983945400542
+    - https://x.com/charliermarsh/status/2126381986692399477
+    - https://x.com/charliermarsh/status/2126381988965646347
+  sourceKind: thread
+  tension: 에이전트 비용은 입력 토큰·프롬프트 캐싱 문제라는 통념 vs. 실제론 API가 스트리밍 중 툴 목록·토큰 카운트·시퀀스 번호 같은 불필요한 바이트를 다시 내려보내는 '출력 쪽 낭비'가 컸다.
+  kitIdea: 자기 에이전트/MCP 클라이언트의 스트리밍 응답을 한 세션 동안 덤프해 이벤트 타입별 바이트 비중을 재고, 툴 카탈로그 반복이 얼마나 되는지 확인한다.
+  primaryVerified: true
+  confidence: medium
+  status: idea
+  note: "11/27 스레드. 1차 출처는 PR #62863('Ask the Responses API to omit the echoed tool catalog', 11/21 KST 병합). 약 80% 수신 감소는 Charlie Marsh 본인 측정으로만 귀속한다. 속도 주장은 하지 않는다."
+  score: 64
+  collectedAt: 2026-11-30
 - slug: codex-maintenance-evidence-before-deletion
   topic: OpenAI 엔지니어는 Codex에게 '코드를 지워라'가 아니라 사용 흔적을 모아 삭제의 증거부터 만들게 한다
   category: people
