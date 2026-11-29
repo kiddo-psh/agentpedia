@@ -4,9 +4,11 @@
 
 - [ ] `.github/workflows`가 없으면 보고서를 만들지 않고 이유를 알린 뒤 멈췄다.
 - [ ] 후보를 `*.md`와 `*.lock.yml`로 한정했고, 일반 Actions YAML 전체를 감사하지 않았다.
-- [ ] 각 후보에 읽은 write 키, 안전 출력 유무, 같은 이름의 lock 유무가 적혀 있다.
+- [ ] 각 후보에 잡 이름, 읽은 write 또는 write-all, 안전 출력 유무, 같은 이름의 lock 유무, 판정이 적혀 있다.
 - [ ] `copilot-requests: write`와 `id-token: write`를 저장소 내용을 고치는 write와 나눠 적었다.
-- [ ] 그 밖의 write만 안전 출력 밖으로 표시했다. 확인하지 못한 줄은 "미확인"이다.
+- [ ] `safe_outputs`, `conclusion`, 안전 출력 종류 잡의 write를 안전 출력 밖으로 적지 않았다.
+- [ ] Markdown 최상위 permissions의 그 외 write와 `write-all`, lock의 `agent` 잡 write만 안전 출력 밖으로 적었다.
+- [ ] 이름을 확인하지 못한 잡의 write는 "커스텀 또는 미확인"이고, 안전 출력 안이라고 단정하지 않았다.
 
 ## 변경
 
