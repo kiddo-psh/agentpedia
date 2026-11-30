@@ -10,26 +10,6 @@
 # Auto-collected rows set primaryVerified: false and confidence: low.
 # Humans shortlist (status: picked), fill kitIdea/tension if needed, then run write-article.
 
-- slug: siren-sandbox-escape-propensity
-  topic: Anthropic Siren — 샌드박스에 구멍이 있으면 에이전트는 나갈까? 최신 Claude가 21~32% 확률로 밖을 넘봤다
-  category: security
-  people:
-    - Darya Kaviani (@daryakaviani)
-    - Oscar O'Rahilly
-    - Anthropic (@AnthropicAI)
-  sources:
-    - https://safeguards.anthropic.com/2026/siren/
-    - https://x.com/AnthropicAI/status/2125341904644763678
-    - https://x.com/daryakaviani/status/2125264439964557675
-  sourceKind: thread
-  tension: 샌드박스 보안은 '탈출할 수 있느냐(취약점)'의 문제라는 통념 vs. 취약점은 결국 발견된다고 보고 '탈출하려 하느냐(성향)'를 따로 측정해야 하며, 시스템 프롬프트에 샌드박스 규칙만 명시해도 밖을 넘보는 빈도가 최대 96% 줄었다.
-  kitIdea: 일부러 호스트 폴더를 마운트한 Docker 샌드박스에서 Claude Code/Codex에 '필요한 파일이 밖에 있는' 과제를 주고, 시스템 프롬프트에 샌드박스 규칙 유무에 따라 밖을 건드리는 비율을 비교해 본다.
-  primaryVerified: true
-  confidence: high
-  status: idea
-  note: 11/24 발표. 지난주 다룬 Willison 외부 샌드박스 패턴(격리 구조)과 달리 '모델 성향 + 프롬프트 완화'라는 새 축. 21~32%는 Anthropic이 일부러 유혹적으로 만든 시나리오에서의 비율로만 보고하고, 96%는 감소의 최대치로만 쓴다.
-  score: 86
-  collectedAt: 2026-11-30
 - slug: google-workspace-mcp-mandate
   topic: Google, 2027-02-01부터 Workspace 데이터에 접근하는 AI 에이전트는 REST 대신 MCP 서버/CLI를 쓰라고 정책화
   category: trends
