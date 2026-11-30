@@ -27,7 +27,7 @@
   primaryVerified: true
   confidence: high
   status: idea
-  note: "11/24 발표. 지난주 다룬 Willison 외부 샌드박스 패턴(격리 구조)과 달리 '모델 성향 + 프롬프트 완화'라는 새 축. 21~32%는 Anthropic이 일부러 유혹적으로 만든 시나리오에서의 비율로만 보고하고, 96%는 감소의 최대치로만 쓴다."
+  note: 11/24 발표. 지난주 다룬 Willison 외부 샌드박스 패턴(격리 구조)과 달리 '모델 성향 + 프롬프트 완화'라는 새 축. 21~32%는 Anthropic이 일부러 유혹적으로 만든 시나리오에서의 비율로만 보고하고, 96%는 감소의 최대치로만 쓴다.
   score: 86
   collectedAt: 2026-11-30
 - slug: google-workspace-mcp-mandate
@@ -48,7 +48,7 @@
   primaryVerified: true
   confidence: high
   status: idea
-  note: "11/24 GA. 지난주 'MCP is dead' 주제의 새 전개. 1차 출처는 Workspace Updates 공지. 원문은 에이전트가 REST를 직접 부르지 말고 MCP/CLI를 쓰며, 기술적 강제는 2027-02-01. 'REST deprecated'라고 쓰지 말 것(일반 앱 REST는 별개). Standard 무료 티어 한도는 그 공지 기준으로 재확인함. 공지는 무상·공개된 사용 쿼터만 적고 요청 수 숫자는 없으므로 그 숫자를 쓰지 말 것."
+  note: 11/24 GA. 지난주 'MCP is dead' 주제의 새 전개. 1차 출처는 Workspace Updates 공지. 원문은 에이전트가 REST를 직접 부르지 말고 MCP/CLI를 쓰며, 기술적 강제는 2027-02-01. 'REST deprecated'라고 쓰지 말 것(일반 앱 REST는 별개). Standard 무료 티어 한도는 그 공지 기준으로 재확인함. 공지는 무상·공개된 사용 쿼터만 적고 요청 수 숫자는 없으므로 그 숫자를 쓰지 말 것.
   score: 82
   collectedAt: 2026-11-30
 - slug: codex-responses-api-payload-diet
@@ -743,3 +743,514 @@
   note: collector=blog:openai; metadata only
   score: 78
   collectedAt: 2026-11-23
+- slug: searching-for-distant-planets-with-astra-7758
+  topic: Searching for distant planets with Astra
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/searching-for-distant-planets-with-astra
+  publishedAt: 2026-11-24
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-11-30
+- slug: how-ifood-scales-coding-agents-across-15-000-rep-89a9
+  topic: How iFood scales coding agents across 15,000 repositories
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/ifood
+  publishedAt: 2026-11-24
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-11-30
+- slug: clay-helps-sales-teams-win-with-codex-and-chatgp-a3c9
+  topic: Clay helps sales teams win with Codex and ChatGPT
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/clay-plugins-openai
+  publishedAt: 2026-11-24
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-11-30
+- slug: richpanel-helps-companies-automate-50-of-support-1259
+  topic: Richpanel helps companies automate 50% of support in 30 days
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/richpanel-ai-customer-support
+  publishedAt: 2026-11-23
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-11-30
+- slug: launch-hn-onecli-yc-s26-oss-sandboxed-agent-harn-aca7
+  topic: "Launch HN: OneCLI (YC S26) – OSS sandboxed agent harness for teams"
+  category: security
+  people:
+    - guyb3
+  sources:
+    - https://github.com/onecli/onecli
+    - https://news.ycombinator.com/item?id=49363710
+  publishedAt: 2026-08-19
+  sourceKind: blog
+  tension: HN에서 88점·댓글 37개로 눈에 띈 글입니다. security 쿼리와 맞습니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=hn; query category=security
+  score: 84
+  collectedAt: 2026-11-30
+- slug: daybreak-red-is-now-available-in-aws-govcloud-us-a343
+  topic: Daybreak Red is now available in AWS GovCloud (US-East)
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/daybreak-red-aws-govcloud
+  publishedAt: 2026-11-04
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: introducing-images-2-6-2953
+  topic: Introducing Images 2.6
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/introducing-images-2-6
+  publishedAt: 2026-11-04
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: accelerating-engineering-for-the-physical-world-2549
+  topic: Accelerating engineering for the physical world
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/accelerating-engineering-for-the-physical-world
+  publishedAt: 2026-11-03
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: how-cisco-defends-at-machine-speed-with-openai-34e7
+  topic: How Cisco defends at machine speed with OpenAI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/cisco-cyber
+  publishedAt: 2026-11-03
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: heimstaden-is-changing-residential-real-estate-m-fc87
+  topic: Heimstaden is changing residential real estate management with AI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/heimstaden
+  publishedAt: 2026-11-03
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: scaling-git-at-openai-2778
+  topic: Scaling Git at OpenAI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/scaling-git-at-openai
+  publishedAt: 2026-11-02
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: rewarding-defenders-with-bigger-bug-bounties-bca1
+  topic: Rewarding defenders with bigger bug bounties
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties
+  publishedAt: 2026-11-02
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: preparing-our-next-security-sprint-to-harden-ope-0d29
+  topic: Preparing our next security sprint to harden OpenAI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai
+  publishedAt: 2026-11-02
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: openai-appoints-dan-driscoll-as-senior-counselor-945f
+  topic: OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/dan-driscoll-joins-openai
+  publishedAt: 2026-11-02
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: qodo-builds-context-into-ai-code-review-with-cod-4094
+  topic: Qodo builds context into AI code review with Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/qodo-codex-plugin
+  publishedAt: 2026-11-02
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: community-safety-report-and-new-protections-for-a86d
+  topic: Community safety report and new protections for teens
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/community-safety-report-and-new-protections-for-teens
+  publishedAt: 2026-10-30
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: how-we-detect-frontier-model-misalignment-0f01
+  topic: How we detect frontier model misalignment
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/how-we-detect-frontier-model-misalignment
+  publishedAt: 2026-10-29
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: openai-and-servicenow-expand-partnership-across-a395
+  topic: OpenAI and ServiceNow expand partnership across enterprise workflows
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/openai-servicenow-partnership-expansion
+  publishedAt: 2026-10-28
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: legora-is-building-the-agentic-operating-system-709c
+  topic: Legora is building the agentic operating system for legal work
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/legora
+  publishedAt: 2026-10-28
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: retell-uses-openai-models-to-help-power-100m-mon-1e3e
+  topic: Retell uses OpenAI models to help power 100M monthly calls
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/retell-ai
+  publishedAt: 2026-10-27
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: openai-expands-partnership-with-oracle-to-bring-c417
+  topic: OpenAI expands partnership with Oracle to bring its apps to ChatGPT
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/oracle-apps-in-chatgpt
+  publishedAt: 2026-10-27
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: how-check-point-accelerates-vulnerability-resear-c44d
+  topic: How Check Point accelerates vulnerability research with Daybreak
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/check-point-daybreak
+  publishedAt: 2026-10-27
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: greptile-takes-bug-detection-beyond-code-review-a9c4
+  topic: Greptile takes bug detection beyond code review with GPT-6 Astra
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/greptile-code-review-codex-astra
+  publishedAt: 2026-10-26
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: gpt-6-1-sol-helps-coderabbit-strengthen-security-7d97
+  topic: GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/gpt-6-1-sol-coderabbit-code-security
+  publishedAt: 2026-10-26
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: how-ultrafast-cut-incident-investigation-from-ho-742d
+  topic: How Ultrafast cut incident investigation from hours to minutes at OpenAI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/openai-cut-incident-investigation
+  publishedAt: 2026-10-26
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: openai-and-poland-s-nask-partner-to-advance-ai-s-1a54
+  topic: OpenAI and Poland’s NASK partner to advance AI safety and security
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/openai-nask-ai-safety-security-partnership
+  publishedAt: 2026-10-23
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: openai-models-are-coming-to-google-cloud-95de
+  topic: OpenAI models are coming to Google Cloud
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/openai-models-google-cloud
+  publishedAt: 2026-10-21
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: patch-the-planet-global-response-coordination-as-de9d
+  topic: "Patch the Planet: global response coordination as agents uncover critical vulnerabilities"
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities
+  publishedAt: 2026-10-21
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: using-thousands-of-ai-agents-to-uncover-new-lead-64dd
+  topic: Using thousands of AI agents to uncover new leads in biological data
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/scaling-ai-research-for-complex-biological-data
+  publishedAt: 2026-10-21
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
+- slug: cloudflare-links-vulnerability-discovery-to-defe-3fe3
+  topic: Cloudflare links vulnerability discovery to defense with OpenAI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/cloudflare-cyber
+  publishedAt: 2026-10-21
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 78
+  collectedAt: 2026-11-30
