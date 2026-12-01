@@ -10,27 +10,6 @@
 # Auto-collected rows set primaryVerified: false and confidence: low.
 # Humans shortlist (status: picked), fill kitIdea/tension if needed, then run write-article.
 
-- slug: google-workspace-mcp-mandate
-  topic: Google, 2027-02-01부터 Workspace 데이터에 접근하는 AI 에이전트는 REST 대신 MCP 서버/CLI를 쓰라고 정책화
-  category: trends
-  people:
-    - Chandu Thota (@ChanduThota)
-    - Philipp Schmid (@_philschmid)
-    - Michael Grinich (@grinich)
-  sources:
-    - https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html
-    - https://x.com/ChanduThota/status/2125275496355348799
-    - https://x.com/grinich/status/2125681805189869791
-    - https://x.com/_philschmid/status/2125296446459056156
-  sourceKind: thread
-  tension: 지난주까지 'Code Mode 때문에 MCP는 끝났다'는 논쟁이 돌았지만, Google은 오히려 에이전트의 Workspace 접근을 MCP/CLI로 강제한다 — 'MCP가 이겼다' vs '플랫폼이 쿼터·DLP 통제 수단으로 MCP를 쓰는 것뿐'.
-  kitIdea: 같은 Gmail/Drive 작업을 REST API 직접 호출 vs Workspace MCP 서버 vs Workspace CLI로 에이전트에게 시켜 토큰 사용량·지연·승인 프롬프트 횟수를 비교한다.
-  primaryVerified: true
-  confidence: high
-  status: idea
-  note: 11/24 GA. 지난주 'MCP is dead' 주제의 새 전개. 1차 출처는 Workspace Updates 공지. 원문은 에이전트가 REST를 직접 부르지 말고 MCP/CLI를 쓰며, 기술적 강제는 2027-02-01. 'REST deprecated'라고 쓰지 말 것(일반 앱 REST는 별개). Standard 무료 티어 한도는 그 공지 기준으로 재확인함. 공지는 무상·공개된 사용 쿼터만 적고 요청 수 숫자는 없으므로 그 숫자를 쓰지 말 것.
-  score: 82
-  collectedAt: 2026-11-30
 - slug: codex-responses-api-payload-diet
   topic: Codex, Responses API가 매 응답마다 툴 카탈로그를 3번 되돌려 보내던 걸 끊어 수신 데이터 약 80% 감소
   category: trends
