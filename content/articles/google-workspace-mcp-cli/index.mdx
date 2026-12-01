@@ -16,12 +16,12 @@ apply:
     - "호출이 있을 때만 `docs/workspace-agent-access.md`에 분류표 추가(docs/가 없으면 생성, 같은 이름이면 다른 이름). 칸은 외부 REST 후보, 공식 MCP, gwscli, gwscli가 아닌 gws, 내부 여부. 비밀 값은 경로와 줄 번호만"
     - "표의 다음 단계에는 공식 문서 URL만 적음. OAuth 클라이언트, 환경 변수, 의존성은 바꾸지 않음"
   doesNotDo:
-    - "Gmail·Drive·Calendar API를 호출하거나 gwscli를 설치·로그인하지 않습니다. 토큰, 지연, 요청 수를 재거나 채우지 않습니다."
+    - "Workspace API를 호출하거나 gwscli를 설치·로그인하지 않습니다. 토큰, 지연, 요청 수를 재거나 채우지 않습니다."
     - "OAuth 클라이언트를 만들거나 is_agentic을 바꾸지 않습니다. gwscli가 아닌 gws를 공식 CLI로 바꾸지 않습니다."
     - "검증 명령을 CLAUDE.md에 덧붙이지 않습니다. 키와 토큰 값은 출력하지 않습니다."
   fitsWhen: "Google Workspace REST 호스트, Workspace MCP 호스트, gwscli, gws 중 하나가 레포에 보이는 프로젝트"
   time: "15~25분"
-tryIt: "이 레포에서 gmail.googleapis.com, drive.googleapis.com, calendar-json.googleapis.com, mcp.googleapis.com, gwscli, gwscli가 아닌 gws가 있는 파일 경로만 표로 적어줘. 비밀·토큰·시크릿 값은 적지 마. API 호출, 설치, 로그인은 하지 마. 경로가 있으면 '키트 권장', 없으면 '당장 불필요'. 아무 파일도 바꾸지 마."
+tryIt: "이 레포에서 gmail, drive, docs, sheets, slides, chat, people의 googleapis.com 호스트와 calendar-json.googleapis.com, mcp.googleapis.com, gwscli, gwscli가 아닌 gws가 있는 파일 경로만 표로 적어줘. 비밀 값은 적지 마. API 호출과 설치는 하지 마. 경로가 있으면 '키트 권장', 없으면 '당장 불필요'. 아무 파일도 바꾸지 마."
 draft: false
 publishedAt: 2026-12-02
 keyIdeas:
