@@ -1,0 +1,133 @@
+---
+slug: google-workspace-mcp-cli
+title: "외부 AI 에이전트의 Google Workspace 접근과 MCP·CLI 요구"
+summary: "2026년 11월 24일 Google은 Workspace MCP 서버와 공식 CLI를 일반 제공했습니다. 12월 1일 문서는 외부 에이전트의 REST 직접 호출을 2027년 2월 1일부터 Standard 한도로 묶고, 내부 에이전트는 REST를 남깁니다."
+category: trends
+people: []
+tags: ["google-workspace", "mcp", "cli", "quota", "agents"]
+difficulty: practical
+brief:
+  what: "2026년 11월 24일 Google은 Workspace MCP 서버와 공식 CLI를 일반 제공하고, 에이전트 REST 직접 호출의 강제를 2027년 2월 1일로 적었습니다."
+  why: "외부 에이전트가 REST를 그대로 두면 2027년 2월 1일부터 높은 한도를 받지 못하고, 내부 전용은 REST를 남길 수 있습니다."
+  action: "키트는 레포의 Workspace 호출을 외부 REST, 공식 MCP·gwscli, 내부 전용, 커뮤니티 gws로 나누는 목록만 남깁니다."
+apply:
+  goal: "Workspace 호출을 외부 REST, 공식 MCP·gwscli, 내부 전용, 커뮤니티 gws로 나누는 목록만 남깁니다."
+  changes:
+    - "호출이 있을 때만 `docs/workspace-agent-access.md`에 분류표 추가(docs/가 없으면 생성, 같은 이름이면 다른 이름). 칸은 외부 REST 후보, 공식 MCP, gwscli, gwscli가 아닌 gws, 내부 여부. 비밀 값은 경로와 줄 번호만"
+    - "표의 다음 단계에는 공식 문서 URL만 적음. OAuth 클라이언트, 환경 변수, 의존성은 바꾸지 않음"
+  doesNotDo:
+    - "Workspace API를 호출하거나 gwscli를 설치·로그인하지 않습니다. 토큰, 지연, 요청 수를 재거나 채우지 않습니다."
+    - "OAuth 클라이언트를 만들거나 is_agentic을 바꾸지 않습니다. gwscli가 아닌 gws를 공식 CLI로 바꾸지 않습니다."
+    - "검증 명령을 CLAUDE.md에 덧붙이지 않습니다. 키와 토큰 값은 출력하지 않습니다."
+  fitsWhen: "Google Workspace REST 호스트, Workspace MCP 호스트, gwscli, gws 중 하나가 레포에 보이는 프로젝트"
+  time: "15~25분"
+tryIt: "이 레포에서 gmail, drive, docs, sheets, slides, chat, people의 googleapis.com 호스트와 calendar-json.googleapis.com, mcp.googleapis.com, gwscli, gwscli가 아닌 gws가 있는 파일 경로만 표로 적어줘. 비밀 값은 적지 마. API 호출과 설치는 하지 마. 경로가 있으면 '키트 권장', 없으면 '당장 불필요'. 아무 파일도 바꾸지 마."
+draft: false
+publishedAt: 2026-12-02
+keyIdeas:
+  - "2026년 11월 24일 공지는 Workspace MCP 서버와 공식 CLI의 일반 제공을 알리고, AI 에이전트의 REST 직접 호출에 대한 기술적 강제를 2027년 2월 1일로 적습니다."
+  - "2026년 12월 1일 쿼터 문서는 외부 에이전트의 REST 직접 호출을 막지 않고, 고른 티어와 상관없이 Standard 한도로 묶습니다."
+  - "조직 내부 에이전트는 MCP가 필수가 아닙니다. 조건을 갖추면 REST, MCP 서버, gwscli 중에서 고릅니다."
+  - "공식 CLI 이름은 gwscli입니다. 쿼터 문서는 이 도구가 Workspace MCP 서버를 부른다고 적고, GitHub의 gws는 다른 프로젝트입니다."
+  - "Scaled 티어의 Gmail·Calendar·Drive MCP는 2027년 4월 1일부터 성공한 첫 요청부터 과금됩니다. REST는 하루 무상 한도를 넘긴 뒤입니다."
+sources:
+  - id: workspace-updates
+    title: "Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies"
+    url: https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html
+    author: Google Workspace Updates
+    kind: blog
+    publishedAt: 2026-11-24
+    dateNote: "글 상단의 날짜는 November 24, 2026입니다. 2026년 12월 2일(KST)에 본문을 읽었습니다."
+  - id: quota-tiers
+    title: "Usage tiers and quotas for Google Workspace APIs and MCP servers"
+    url: https://developers.google.com/workspace/guides/quota-usage-tiers
+    author: Google
+    kind: blog
+    publishedAt: 2026-12-01
+    dateNote: "페이지 하단의 Last updated는 2026-12-01 UTC입니다. 최초 게시일이 아니라 그 갱신일을 적습니다. 2026년 12월 2일(KST)에 읽었습니다. 외부 에이전트의 한도, 내부 예외, 5,000요청, 4월 1일 과금 구분, gwscli가 MCP 서버를 부른다는 문장의 근거입니다."
+  - id: workspace-cli
+    title: "Use the Google Workspace command-line interface (CLI)"
+    url: https://developers.google.com/workspace/guides/workspace-cli
+    author: Google
+    kind: blog
+    publishedAt: 2026-11-28
+    dateNote: "페이지 하단의 Last updated는 2026-11-28 UTC입니다. 2026년 12월 2일(KST)에 읽었습니다. gwscli와 GitHub gws의 구분, 제품 API와 MCP 서비스를 함께 켜는 요건, 민감한 동작의 승인 정책의 근거입니다."
+  - id: configure-mcp
+    title: "Configure the Google Workspace MCP servers"
+    url: https://developers.google.com/workspace/guides/configure-mcp-servers
+    author: Google
+    kind: blog
+    publishedAt: 2026-11-28
+    dateNote: "페이지 하단의 Last updated는 2026-11-28 UTC입니다. 2026년 12월 2일(KST)에 읽었습니다. 간접 프롬프트 주입과, MCP 서버로 계정 데이터를 읽고 고치고 지울 수 있다는 문장의 근거입니다."
+---
+
+2026년 11월 24일, Google Workspace Updates에 공지가 올라왔습니다. Workspace <Term id="mcp">MCP</Term> 서버와 공식 Workspace <Term id="cli">CLI</Term>가 일반 제공이 됐습니다. 서버가 다루는 제품은 Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, Tasks입니다. Keep은 곧 온다고만 적혀 있습니다. 공지는 이 제공을 모든 Workspace 고객과 개발자에게 연다고 적습니다. Rapid Release와 Scheduled Release 도메인에는 2주 안에 전원에게 간다고도 적습니다. 2주가 끝나는 날짜는 적혀 있지 않습니다.
+
+## 요구의 대상은 에이전트의 접속이다
+
+제품 목록 다음에 걸리는 것이 접속 방법입니다.
+
+<Quote source="workspace-updates">
+AI agents or similar access tools must use Workspace MCP servers or the Workspace CLI to access Workspace data, rather than calling Workspace REST APIs directly. Technical enforcement begins on February 1, 2027.
+</Quote>
+
+에이전트는 REST를 직접 부르지 말고 MCP 서버나 CLI를 씁니다. 기술적 강제는 2027년 2월 1일에 시작됩니다. 일반 앱의 REST를 폐기한다는 문장은 이 공지에 없습니다. 공지는 REST를 규칙대로 움직이는 앱 호출용으로 두고, 두 도구를 상황에 따라 바뀌는 에이전트 작업용으로 둡니다.
+
+활동 중인 개발자의 99%를 넘는 수는 지금 Standard 티어 안에 있고, 추가 비용 없이 이 API를 계속 씁니다. Standard 티어는 비용이 없고, 공개된 <Term id="usage-quota">사용 쿼터</Term>가 있습니다. 요청이 몇 번인지는 공지에 없습니다.
+
+## 2월 1일의 강제는 한도다
+
+공지의 요구만 읽으면 호출 자체가 거절되는 것처럼 보입니다. 2026년 12월 1일에 갱신된 쿼터 문서는 거절 대신 한도를 적습니다.
+
+<Quote source="quota-tiers">
+Starting February 1, 2027, external AI agents or similar access tools that call Google Workspace REST APIs directly instead of MCP are limited to Standard Tier quotas, regardless of the tier selected.
+</Quote>
+
+외부 에이전트가 REST를 직접 부르면, 프로젝트가 Scaled 티어여도 그날부터 Standard 한도를 넘지 못합니다. 외부 용도로 더 높은 한도를 받으려면 MCP나 `gwscli`로 옮기고 Scaled 티어에 들어가야 합니다.
+
+<Quote source="quota-tiers">
+Internal agentic use cases aren't required to use MCP.
+</Quote>
+
+조직 안에서만 쓰는 에이전트는 MCP가 필수가 아닙니다. 선택지는 REST API, MCP 서버, `gwscli`입니다. 더 높은 한도를 Scaled 없이 받으려면 내부용 예외가 필요합니다. 예외 대상은 같은 Workspace 조직의 사용자만 쓰고, API나 MCP 접근을 제3자와 직접 나누지 않는 프로젝트입니다. 예외를 켜려면 Workspace 최고 관리자 권한이 필요합니다. 외부 대상 OAuth 클라이언트가 있는 프로젝트는 넣지 못합니다.
+
+<Compare
+  before="외부 에이전트가 Workspace REST를 직접 부릅니다. 티어를 올려도 2027년 2월 1일부터 그 경로의 한도는 Standard입니다."
+  after="더 높은 한도는 MCP 서버나 gwscli로 옮긴 외부 에이전트에, Scaled 티어와 함께 있습니다. 내부 전용 프로젝트는 REST를 남길 수 있습니다."
+/>
+
+일반 제공 MCP 서버의 Standard 티어는 결제 계정 없이, 프로젝트마다 그리고 제품마다 하루 최대 5,000요청입니다. 분당 제한은 그 옆에 따로 있습니다. 어떤 MCP 도구는 안에서 API를 여러 번 불러, 호출 한 번이 요청 여러 개로 셉니다. 그래서 5,000과 사용자가 시킨 동작의 수가 같지 않을 수 있습니다.
+
+## 공식 CLI는 MCP로 들어간다
+
+그러면 CLI로 옮기면 REST 한도를 피하는지입니다. 쿼터 문서에서 `gwscli`는 Workspace MCP 서버를 부르는 명령줄 인터페이스입니다. CLI 안내는 명령 묶음마다 제품 API와 MCP 서비스를 함께 켜게 합니다. Tasks만 `tasksmcp.googleapis.com`을 요구하고, People은 `people.googleapis.com` 하나입니다.
+
+<Quote source="workspace-cli">
+gwscli is the official Google Workspace command-line interface. The gws command-line tool on GitHub is a separate, community-maintained project.
+</Quote>
+
+공식 명령 이름은 `gwscli`입니다. GitHub의 `gws`는 커뮤니티가 유지하는 다른 도구입니다. 안내는 `gws`를 쓰는 사람에게 `gwscli`로 옮기기를 권합니다. `gwscli`는 Claude Code, Codex, Antigravity 같은 에이전트를 Workspace에 연결합니다. 메시지를 보내거나 공유 파일을 고치거나 휴지통에 넣거나 지우는 동작에는 사용자와 관리자의 승인 정책이 적용됩니다. 그 밖의 쓰기는 필요한 OAuth 범위를 준 뒤 묻지 않고 실행됩니다. 명령과 출력 스키마는 실행 중에 찾습니다. 고정된 명령 모양을 정적 스크립트에 두면 다음 실행에서 어긋날 수 있습니다.
+
+## 4월 1일에 무상 한도가 갈린다
+
+한도를 넘는 비용은 2027년 4월 1일에 시작합니다. 4월 1일 전 Scaled 사용은 청구하지 않는다고 쿼터 문서가 적습니다. 이후 REST는 요금 구간마다 하루 무상 한도를 넘긴 요청만 비용이 됩니다. Gmail, Calendar, Drive의 Scaled MCP는 하루 무상 한도가 없습니다. 성공한 첫 요청부터 비용이 됩니다. Docs, Sheets, Slides, Chat, Tasks는 한도 규칙에는 들어가고, Scaled MCP 과금에는 아직 들어가지 않습니다.
+
+11월 24일 공지는 Scaled를 고르면 하루 무상 한도를 넘는 API 사용과 MCP 사용만 비용이 된다고 한 문장으로 적었습니다. 12월 1일 쿼터 문서는 MCP의 하루 무상 한도를 빼 놓습니다. 비용을 계산할 때는 12월 1일 문서를 봅니다.
+
+<KeyIdea title="티어는 프로젝트 단위로 켜진다">
+Scaled는 API마다 고르지 않습니다. 프로젝트 전체를 올리면 Standard MCP 무상 한도도 함께 빠집니다. 한도가 저절로 오르지는 않습니다. 더 높은 한도는 따로 요청합니다.
+</KeyIdea>
+
+Standard 티어의 사용은 Google Cloud 청구서에 비용이 생기지 않습니다. 한도를 넘기면 창이 다시 열릴 때까지 요청이 막힙니다. 이미 더 높은 한도를 가진 프로젝트는 4월 1일 전에 Scaled로 들어가거나 내부용 예외를 켜야 그 한도를 유지합니다. 그대로 두면 Standard 한도로 돌아갑니다.
+
+## 통제는 관리 콘솔에 남는다
+
+공지가 이어서 적은 것은 관리자의 통제입니다. Workspace AI Tools Addendum은 2027년 2월 1일에 효력이 생깁니다. 쿼터 문서가 요약한 금지에는, API에서 나온 일부 데이터를 오래 저장하는 일과 API를 긁는 일이 들어 있습니다. 외부 에이전트는 OAuth에 에이전트임을 표시하고 MCP 서버나 CLI로 붙습니다. 관리자는 관리 콘솔의 Security 아래 API Controls에서 기존 앱처럼 접근을 다룹니다. 초안을 만드는 일은 그대로 두고, 외부 파일을 읽거나 데이터를 공유하는 일은 사용자 확인을 요구하는 규칙을 둘 수 있습니다. 사용자 단위 <Term id="dlp">DLP</Term> 규칙은 에이전트를 쓸 때도 적용됩니다. 감사 로그에는 에이전트 동작과 사용자 확인이 남습니다.
+
+개발자 쪽 표시도 갈립니다. 공지는 AI 에이전트가 쓰는 OAuth 클라이언트에서 AI 에이전트용 선택을 켜게 합니다. 필드 이름은 `is_agentic`입니다. 에이전트가 아닌 기능은 다른 클라이언트를 씁니다.
+
+설정 안내가 옆에 두는 한계가 있습니다. 언어 모델에 신뢰하지 않는 데이터를 주면 간접 프롬프트 주입이 됩니다. Workspace MCP 서버에 붙은 에이전트는 계정 안의 데이터를 읽고, 고치고, 지울 수 있습니다. 안내는 프롬프트와 응답을 거르게 합니다. Google이 제공하는 Model Armor를 쓰거나, 다른 수단을 쓰면 그 사실을 문서에 남기게 합니다.
+
+## 가져갈 질문은 이 호출의 자리다
+
+2027년 2월 1일 전에 물을 것은, 이 호출이 외부 에이전트의 REST 직접 호출인지입니다. 그렇다면 더 높은 한도는 MCP나 `gwscli`와 Scaled 티어 쪽에 있습니다. 조직 안에서만 쓰는 프로젝트라면 REST를 남겨 둘 수 있습니다. GitHub의 `gws`를 공식 명령으로 세면 이 문서의 CLI가 아닙니다.
