@@ -515,3 +515,18 @@
   term: DLP
   en: Data Loss Prevention
   definition: 조직이 정한 규칙으로 민감한 데이터가 밖으로 나가지 않게 막는 장치입니다. 메일이나 파일을 다루는 도구에 같은 규칙을 걸 수 있습니다.
+
+- id: threat-model
+  term: 위협 모델
+  en: threat model
+  definition: 시스템과 통신, 방어, 배포, 사업 영향을 적어 두고 취약점의 우선순위를 다시 볼 때 기준으로 삼는 공유 문서입니다.
+
+- id: cvss
+  term: CVSS
+  en: Common Vulnerability Scoring System
+  definition: 취약점의 주요 특성을 잡아 심각도를 숫자로 나타내게 하는 공개 표준입니다. FIRST의 CVSS SIG가 유지합니다.
+
+- id: kev
+  term: KEV
+  en: Known Exploited Vulnerabilities
+  definition: 미국 CISA가 실제로 악용된 취약점을 모아 두는 목록입니다. 취약점 관리의 우선순위를 정할 때 입력으로 쓰라고 안내합니다.
