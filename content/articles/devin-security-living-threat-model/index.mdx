@@ -1,0 +1,118 @@
+---
+slug: devin-security-living-threat-model
+title: "Devin Security가 취약점 순서를 살아 있는 위협 모델로 다시 매기는 방식"
+summary: "2026년 10월 26일 The Cognition Team은 Devin Security가 배포와 방어를 담은 위협 모델로 발견을 다시 보고, 점수 조정은 사람 승인을 거친다고 밝혔습니다. 그 순서와 발표의 한계를 정리합니다."
+category: startup
+people: [the-cognition-team]
+tags: ["devin", "threat-model", "vulnerability", "cvss", "security"]
+difficulty: practical
+brief:
+  what: "2026년 10월 26일 The Cognition Team은 Devin Security가 맞춤 위협 모델로 악용 가능성과 피해를 다시 본다고 밝혔습니다."
+  why: "스캐너 심각도는 배포와 방어를 모르면서도 기한을 만듭니다. 잘못된 순서에 시간을 쓰면 급한 결함이 남습니다."
+  action: "키트는 코드에서 읽은 시스템 지도만 초안으로 남기고, 배포와 사업 영향은 빈 질문으로 둡니다."
+apply:
+  goal: "코드에서 읽은 시스템 지도만 적고, 배포와 사업 영향은 질문으로 둡니다. 점수는 바꾸지 않습니다."
+  changes:
+    - "승인하면 아직 없는 `docs/threat-model.md`(이미 있으면 번호를 올린 빈 이름)에 코드에서 읽은 서비스·호스트·통신·배포 단서와 그 경로를 적습니다. 있는 파일은 덮어쓰지 않습니다."
+    - "리전, 내부 전용 여부, 사업 영향 세 질문은 빈칸입니다. 네트워크 정책과 안 쓰는 코드는 파일에서 확인한 것만 적고, 없으면 확인하지 못함으로 둡니다."
+  doesNotDo:
+    - "애플리케이션 코드, 인프라, 보안 그룹, 웹 방화벽, 이슈, PR을 수정하지 않습니다."
+    - "CVSS나 심각도를 바꾸거나 발견을 기각하지 않습니다. 스캐너를 실행하지 않습니다."
+    - "설치, 빌드, 배포, 커밋, 푸시를 하지 않습니다. 비밀 값은 읽거나 적지 않습니다."
+  fitsWhen: "서비스 정의나 배포 설정을 읽을 수 있는 저장소"
+  time: "15~25분"
+tryIt: "이 레포에서 Dockerfile, compose, k8s, terraform, fly.toml, serverless, .github/workflows 같은 배포·서비스 파일을 경로만 나열해 줘. 리전, 내부 전용, 사업 영향은 추측하지 마. 없으면 없다고만 해. docs/threat-model.md 유무도 알려 줘. 읽기만 하고 아무 파일도 바꾸지 마."
+draft: false
+publishedAt: 2026-12-03
+keyIdeas:
+  - "심각도는 코드베이스, 배포, 이미 있는 방어를 모르면서도 준수 기한을 만들 수 있습니다."
+  - "위협 모델은 시스템, 통신, 네트워크 정책, 보안 그룹, 배포, 안 쓰는 코드를 담는 공유 문서입니다."
+  - "리전, 내부 전용 여부, 사업 영향은 팀이 채우고, 시스템이 바뀌면 문서도 같이 고칩니다."
+  - "위험 조정은 사람 승인이 필요하고, 원래 CVSS는 조정 옆에 남습니다. KEV 등재 항목은 라벨을 바꾸지 않습니다."
+  - "인프라 완화는 노출만 줄이고 결함은 열린 채로 둡니다. 코드 수정은 가상 머신에서 재현과 테스트 뒤 PR로 남습니다."
+  - "무료 스캔, 수정 크레딧, 수천 건 병렬은 Cognition의 발표이고 찾은 건수나 수정 정확도는 적혀 있지 않습니다."
+sources:
+  - id: devin-security
+    title: "Devin Security: Find and fix your most dangerous vulnerabilities"
+    url: https://cognition.com/blog/devin-security
+    author: The Cognition Team
+    kind: blog
+    publishedAt: 2026-10-26
+    dateNote: "페이지에 By The Cognition Team, 2026.10.26으로 적혀 있습니다. 2026-12-03에 HTML 본문을 읽었습니다."
+  - id: first-cvss
+    title: "Common Vulnerability Scoring System SIG"
+    url: https://www.first.org/cvss/
+    author: FIRST
+    kind: blog
+    accessedAt: 2026-12-03
+    dateNote: "게시일이 없는 소개 페이지입니다. CVSS가 취약점의 주요 특성을 숫자 점수로 나타낸다는 설명의 근거로만 썼습니다."
+  - id: cisa-kev
+    title: "Known Exploited Vulnerabilities Catalog"
+    url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    author: CISA
+    kind: blog
+    accessedAt: 2026-12-03
+    dateNote: "계속 갱신되는 목록 페이지라 게시일 대신 열람일을 적습니다. CISA가 실제로 악용된 취약점의 기준 목록을 유지한다는 문장의 근거로만 썼습니다."
+---
+
+2026년 10월 26일 The Cognition Team은, 보안 팀이 고칠 수 있는 것보다 많은 발견을 이미 들고 있다고 적었습니다. 그날 발표한 제품이 Devin Security입니다. 취약점을 찾고, 우선순위를 매기고, 끝까지 고칩니다.
+
+## 심각도 점수는 배포를 모른다
+
+기한은 그 심각도에서 옵니다. 점수를 매긴 도구는 코드베이스를 모릅니다. 배포 방식도, 이미 깔린 방어도 모릅니다.
+
+<Quote source="devin-security">
+Too many tools assign issues severity ratings without understanding the codebase, how it is deployed, or the defenses already in place.
+</Quote>
+
+코드베이스와 배포, 이미 있는 방어를 모른 채 매긴 심각도입니다. 그 점수는 어떤 위험을 부풀리고 어떤 위험은 깎습니다. 준수나 정책의 기한은 그대로 따라옵니다. 엔지니어 시간은 애매한 발견을 조사하는 데 들어가고, 어느 결함이 급한지는 그대로입니다.
+
+## 위협 모델이 스캔의 지도가 된다
+
+그래서 순서를 다시 매길 문서가 필요합니다. Devin Security는 보안 팀, 엔지니어링 팀과 함께 살아 있는 <Term id="threat-model">위협 모델</Term>을 만듭니다. 공유 문서에는 시스템, 서비스, 호스트와 그 통신이 들어갑니다. 네트워크 정책과 보안 그룹, 코드의 배포 방식, 쓰이지 않는 코드도 들어갑니다.
+
+코드만으로 비는 칸은 팀이 채웁니다. 서비스가 어느 리전에서 도는지, 내부에서만 쓰이는지입니다. Devin은 사업 영향도 묻습니다. 한 사용자가 다른 사용자의 데이터를 읽는 경우, 관리자 권한을 얻는 경우, 돈을 내지 않고 제품을 쓰는 경우입니다. 그 답이 문서에 들어갑니다. 시스템이 바뀌면 팀과 Devin이 문서를 함께 고칩니다. 스캔과 조사, 수정은 이 문서를 따릅니다.
+
+<KeyIdea title="코드 밖의 칸이 순서를 바꿉니다">
+리전, 내부 전용 여부, 데이터 유출과 권한 상승과 무임 사용의 영향은 코드만으로 정해지지 않습니다. 그 칸이 비면 심각도 순서가 그대로입니다.
+</KeyIdea>
+
+## 점수를 내리려면 사람이 승인한다
+
+발견은 이 문서에 비춰 다시 점수를 받습니다. 기준은 이 환경에서 악용할 수 있는지, 피해가 얼마인지입니다. 팀은 지금 고칠 것, 일정을 잡을 것, 위험을 문서로 조정할 것을 나눕니다. 해결이 언제나 PR은 아닙니다.
+
+### 라벨은 증거와 함께 제안한다
+
+요건이 허용하면 Devin은 오탐을 문서로 남기거나, 도달 가능성과 접근 통제, 다른 완화 요인을 근거로 위험 조정을 제안합니다. 위험 수용 기록도 준비할 수 있습니다.
+
+<Quote source="devin-security">
+Each proposal requires human approval, and the original CVSS score remains alongside any adjustment. KEV-listed vulnerabilities are never relabeled.
+</Quote>
+
+조정안마다 사람이 승인합니다. 원래 <Term id="cvss">CVSS</Term> 점수는 조정 옆에 남고, <Term id="kev">KEV</Term>에 오른 취약점은 라벨이 바뀌지 않습니다.
+
+### 인프라 완화는 결함을 열어 둔다
+
+접근이 설정돼 있으면 Devin은 웹 방화벽 규칙을 넣거나, 보안 그룹을 바꾸거나, 서비스의 공개 접근을 뗄 수 있습니다. 노출은 줄고, 결함 자체는 열린 채로 남습니다. 영구 수정은 그 다음입니다.
+
+### 수정은 가상 머신에서 PR로 남긴다
+
+결함을 고칠 때 세션은 독립된 가상 머신에서 돌아갑니다. 세션은 취약점을 재현하고, 수정을 쓰고, 재현 테스트와 기존 테스트를 돌린 뒤, 증거가 붙은 PR을 엽니다.
+
+### 반복되면 구조에서 뺀다
+
+같은 종류의 결함이 반복되면 Devin은 더 넓은 변경을 견적하고 구현을 도울 수 있습니다. 인가 검사를 한곳으로 모으거나, 질의에 매개변수를 넣는 일이 예입니다. Devin은 결과를 기존 보안 도구에 되돌리고, 근거 기록을 POA&M과 GRC 도구로 내보낼 수 있습니다.
+
+## 깊은 스캔은 모델을 고정하지 않는다
+
+복잡한 연쇄 악용은 깊은 스캔이 찾습니다. Claude Mythos와 다른 프론티어 사이버 모델이 돌립니다. 기업 팀은 그 모델에 따로 접근하지 않은 채 Devin 안에서 씁니다. 보안 <Term id="agent-harness">하네스</Term>는 위협 모델로 이 스캔을 이끕니다.
+
+Devin Security는 특정 모델에 묶이지 않습니다. 여러 연구실의 사이버 모델을 한 제품에서 고르고, 모델이 나아지면 일에 맞는 것을 고릅니다. 기존 스캐너와 버그 바운티, 보안 권고의 발견도 API와 연동으로 들어옵니다. 중복은 빠지고, 프론티어 모델이 다시 확인합니다.
+
+## 세션마다 가상 머신이 하나씩 있다
+
+병렬이 되는 이유는 세션이 나눠져 있기 때문입니다. 2년 넘게 Devin은 큰 엔지니어링 작업을 이렇게 해 왔습니다. 세션마다 가상 머신이 있어 재현과 수정, 시험이 서로 섞이지 않습니다. 그 자리에서 세션과 스캔, 수정을 한 번에 수천 건 돌릴 수 있습니다.
+
+같은 글의 두 번째 발표는 크레딧입니다. Cognition은 수억 달러 규모의 Devin 크레딧을 약속합니다. 현재와 앞으로의 기업 고객에게는 프론티어 사이버 모델로 복잡한 취약점을 찾는 무료 스캔을 제공합니다. 신규 고객에게는 가장 위험한 결함을, 공격자가 악용하기 전에 고치도록 돕는 수정 크레딧도 줄 수 있습니다. 조사와 수정은 Cognition 팀이 고객과 함께합니다.
+
+무료 스캔과 수정 크레딧, 수천 건은 이 발표가 밝힌 제공 범위와 구조입니다. 찾은 건수와 수정이 맞았는지는 발표에 없습니다. 가져갈 질문은 내 스캐너 순서가 배포와 방어, 사업 영향을 보는지입니다. 점수를 내릴 때 원래 CVSS는 남는지, 실제로 악용 중인 항목은 라벨 변경에서 빠지는지도 같이 보면 됩니다.
