@@ -1184,3 +1184,514 @@
   note: collector=blog:openai; metadata only
   score: 78
   collectedAt: 2026-11-30
+- slug: sierra-completes-3-months-of-work-in-2-days-with-d558
+  topic: Sierra completes 3 months of work in 2 days with Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/sierra-internal-ai-codex
+  publishedAt: 2026-12-04
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-07
+- slug: how-godaddy-brings-openai-daybreak-into-everyday-2945
+  topic: How GoDaddy brings OpenAI Daybreak into everyday security work
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/godaddy
+  publishedAt: 2026-12-02
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-07
+- slug: momentic-builds-software-tests-that-adapt-as-pro-b0b0
+  topic: Momentic builds software tests that adapt as products change
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/momentic
+  publishedAt: 2026-12-02
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-07
+- slug: netomi-unlocks-the-agentic-web-for-the-enterpris-c342
+  topic: Netomi unlocks the agentic web for the enterprise
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/netomi-2026
+  publishedAt: 2026-11-30
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-07
+- slug: people-must-remain-in-control-of-the-future-ed36
+  topic: People must remain in control of the future
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/people-must-remain-in-control-of-the-future
+  publishedAt: 2026-11-30
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-07
+- slug: how-godaddy-scales-security-with-openai-daybreak-a8d4
+  topic: How GoDaddy scales security with OpenAI Daybreak
+  category: people
+  people:
+    - OpenAI
+  sources:
+    - https://www.youtube.com/shorts/v_8JKG3rwQc
+  publishedAt: 2026-12-04
+  sourceKind: video
+  tension: YouTube 채널 OpenAI의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:openai; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-07
+- slug: how-godaddy-scales-security-with-openai-daybreak-6ac8
+  topic: How GoDaddy scales security with OpenAI Daybreak
+  category: people
+  people:
+    - OpenAI
+  sources:
+    - https://www.youtube.com/watch?v=82q_tzFR-BI
+  publishedAt: 2026-12-04
+  sourceKind: video
+  tension: YouTube 채널 OpenAI의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:openai; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-07
+- slug: customizing-gpt-live-ed55
+  topic: Customizing GPT-Live
+  category: people
+  people:
+    - OpenAI
+  sources:
+    - https://www.youtube.com/watch?v=zi6kClQG76w
+  publishedAt: 2026-12-04
+  sourceKind: video
+  tension: YouTube 채널 OpenAI의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:openai; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-07
+- slug: show-hn-product-analytics-and-evals-for-agent-se-a078
+  topic: "Show HN: Product analytics (and evals) for agent sessions on your MCP"
+  category: trends
+  people:
+    - screm
+  sources:
+    - https://armature.tech/
+    - https://news.ycombinator.com/item?id=49157807
+  publishedAt: 2026-08-03
+  sourceKind: blog
+  tension: HN에서 42점·댓글 8개로 눈에 띈 글입니다. trends 쿼리와 맞습니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=hn; query category=trends
+  score: 71
+  collectedAt: 2026-12-07
+- slug: democratic-governance-of-frontier-ai-part-ii-emp-e270
+  topic: "Democratic governance of frontier AI, part II: Empowering cyber defenders"
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/empowering-cyber-defenders
+  publishedAt: 2026-10-21
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: terminal-x-matches-senior-investor-judgment-88-6-aa88
+  topic: Terminal X matches senior investor judgment 88.6% with GPT-6.1
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/terminal-x
+  publishedAt: 2026-10-20
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: how-grupo-boticario-uses-ai-to-strengthen-human-86db
+  topic: How Grupo Boticário uses AI to strengthen human connections
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/grupo-boticario
+  publishedAt: 2026-10-16
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: how-localiza-reorganized-work-around-generative-d3b9
+  topic: How Localiza reorganized work around generative AI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/localiza-generative-ai
+  publishedAt: 2026-10-16
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: stack-overflow-for-agents-triples-signups-with-c-9e63
+  topic: Stack Overflow for Agents triples signups with ChatGPT plugin
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/stack-overflow-chatgpt-plugin
+  publishedAt: 2026-10-16
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: benefit-street-partners-answers-questions-faster-b675
+  topic: Benefit Street Partners answers questions faster with Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/benefit-street-partners
+  publishedAt: 2026-10-16
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: bringing-gpt-rosalind-to-academic-research-labs-3216
+  topic: Bringing GPT-Rosalind to academic research labs
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/introducing-the-rosalind-academic-plan
+  publishedAt: 2026-10-15
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: sullivan-cromwell-brings-legal-expertise-into-ag-94ea
+  topic: Sullivan & Cromwell brings legal expertise into agreement review
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/sullivan-cromwell
+  publishedAt: 2026-10-15
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: amp-puts-ai-agents-to-work-beyond-code-with-open-57c3
+  topic: Amp puts AI agents to work beyond code with OpenAI models
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/amp-beyond-coding
+  publishedAt: 2026-10-14
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: how-third-moment-research-runs-10-000-agents-for-a8b8
+  topic: How Third Moment Research runs 10,000 agents for 36+ hours
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/third-moment-research
+  publishedAt: 2026-10-14
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: how-block-is-building-ai-powered-security-with-o-94ee
+  topic: How Block is building AI-powered security with OpenAI technology
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/block-ai-powered-security
+  publishedAt: 2026-10-14
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: the-eu-s-next-chapter-in-ai-is-agentic-200a
+  topic: The EU’s next chapter in AI is agentic
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic
+  publishedAt: 2026-10-14
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: asana-cuts-model-costs-76x-in-browser-tests-with-9bf9
+  topic: Asana cuts model costs 76x in browser tests with GPT-6.1 Sol
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/asana-browser-agent
+  publishedAt: 2026-10-09
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: how-oracle-turns-days-of-work-into-minutes-with-db7b
+  topic: How Oracle turns days of work into minutes with ChatGPT and Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/oracle
+  publishedAt: 2026-10-08
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: legalon-halves-codex-costs-while-maintaining-dev-45d6
+  topic: LegalOn halves Codex costs while maintaining development speed
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/legalon-halves-codex-costs
+  publishedAt: 2026-10-08
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: advancing-computer-use-with-ironclad-f57e
+  topic: Advancing computer use with Ironclad
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/advancing-computer-use-with-ironclad
+  publishedAt: 2026-10-06
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: building-advertising-for-the-way-people-use-ai-2d8e
+  topic: Building advertising for the way people use AI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/new-chatgpt-ads-format-and-measurement
+  publishedAt: 2026-10-05
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: a-model-guide-for-the-gpt-6-family-c38a
+  topic: A model guide for the GPT-6 family
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/practical-guide-building-gpt-6
+  publishedAt: 2026-10-02
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: chatham-scales-its-capital-markets-expertise-wit-8825
+  topic: Chatham scales its capital markets expertise with OpenAI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/chatham-financial
+  publishedAt: 2026-10-02
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: devday-2026-recap-6071
+  topic: DevDay 2026 Recap
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/devday-2026-recap
+  publishedAt: 2026-09-29
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
+- slug: towards-safety-cases-for-frontier-ai-training-2fc5
+  topic: Towards safety cases for frontier AI training
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/towards-safety-cases-for-frontier-ai-training
+  publishedAt: 2026-09-28
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-07
