@@ -1695,3 +1695,513 @@
   note: collector=blog:openai; metadata only
   score: 70
   collectedAt: 2026-12-07
+- slug: how-mazda-and-openai-are-rethinking-automotive-d-8e6b
+  topic: How Mazda and OpenAI are rethinking automotive design with Astra
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/mazda-openai-automotive-design-astra
+  publishedAt: 2026-12-09
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-14
+- slug: how-much-water-and-electricity-does-ai-use-d078
+  topic: How much water and electricity does AI use?
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/how-much-water-and-electricity-does-ai-use
+  publishedAt: 2026-12-09
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-14
+- slug: scaling-a-coordinated-response-to-critical-vulne-ed14
+  topic: Scaling a coordinated response to critical vulnerabilities
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/vulnerability-response-with-ai
+  publishedAt: 2026-12-08
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-14
+- slug: perplexity-builds-and-secures-ai-search-with-cod-6e72
+  topic: Perplexity builds and secures AI search with Codex and Daybreak
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+  publishedAt: 2026-12-08
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-14
+- slug: millennium-expands-access-to-openai-models-and-e-9d98
+  topic: Millennium expands access to OpenAI models and expertise
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/millennium-expands-openai-access
+  publishedAt: 2026-12-08
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-14
+- slug: inside-anthropic-our-new-podcast-97d7
+  topic: "Inside Anthropic: Our new podcast"
+  category: people
+  people:
+    - Anthropic
+  sources:
+    - https://www.youtube.com/shorts/qLA1x2ytak8
+  publishedAt: 2026-12-11
+  sourceKind: video
+  tension: YouTube 채널 Anthropic의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:anthropic; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-14
+- slug: audio-and-video-understanding-in-gpt-6-3-astra-9aaf
+  topic: Audio and Video Understanding in GPT-6.3 Astra
+  category: people
+  people:
+    - OpenAI
+  sources:
+    - https://www.youtube.com/watch?v=DGDYHz6j2-8
+  publishedAt: 2026-12-11
+  sourceKind: video
+  tension: YouTube 채널 OpenAI의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:openai; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-14
+- slug: who-can-build-for-the-web-netlify-s-matt-biilman-ee32
+  topic: Who can build for the web? Netlify’s Matt Biilmann on Codex
+  category: people
+  people:
+    - OpenAI
+  sources:
+    - https://www.youtube.com/shorts/Inf8K0wTALQ
+  publishedAt: 2026-12-09
+  sourceKind: video
+  tension: YouTube 채널 OpenAI의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:openai; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-14
+- slug: how-coding-agents-like-codex-are-expanding-netli-4fb5
+  topic: How coding agents like Codex are expanding Netlify’s audience
+  category: people
+  people:
+    - OpenAI
+  sources:
+    - https://www.youtube.com/watch?v=q3b7xJ_6svY
+  publishedAt: 2026-12-09
+  sourceKind: video
+  tension: YouTube 채널 OpenAI의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:openai; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-14
+- slug: now-available-chatgpt-for-real-estate-a1d0
+  topic: "Now available: ChatGPT for Real Estate"
+  category: people
+  people:
+    - OpenAI
+  sources:
+    - https://www.youtube.com/watch?v=5dsbNngehvs
+  publishedAt: 2026-12-08
+  sourceKind: video
+  tension: YouTube 채널 OpenAI의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:openai; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-14
+- slug: how-sierra-used-codex-to-test-100-pull-requests-889f
+  topic: How Sierra used Codex to test 100+ pull requests
+  category: people
+  people:
+    - OpenAI
+  sources:
+    - https://www.youtube.com/watch?v=xs5EmF0Wg_g
+  publishedAt: 2026-12-08
+  sourceKind: video
+  tension: YouTube 채널 OpenAI의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:openai; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-14
+- slug: how-sierra-built-role-based-access-control-in-2-bbd5
+  topic: How Sierra built role-based access control in 2 days with Codex
+  category: people
+  people:
+    - OpenAI
+  sources:
+    - https://www.youtube.com/shorts/jMTZpXBFiaw
+  publishedAt: 2026-12-08
+  sourceKind: video
+  tension: YouTube 채널 OpenAI의 최신 영상입니다. 타임스탬프 인용이 가능한 1차 출처 후보입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=youtube:openai; Atom metadata only (no transcript)
+  score: 75
+  collectedAt: 2026-12-14
+- slug: are-you-a-codex-original-833e
+  topic: Are you a Codex Original?
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/form/codex-originals
+  publishedAt: 2026-09-28
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: proaction-boosts-sales-60-and-saves-75-hours-wit-9de0
+  topic: Proaction boosts sales 60% and saves 75+ hours with Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/proaction
+  publishedAt: 2026-09-25
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: ringg-s-ai-agents-resolve-up-to-65-of-customer-c-4e56
+  topic: Ringg’s AI agents resolve up to 65% of customer calls with OpenAI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/ringg
+  publishedAt: 2026-09-23
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: sam-altman-s-remarks-at-the-united-nations-secur-347b
+  topic: Sam Altman’s remarks at the United Nations Security Council
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/sam-altman-un-security-council-remarks
+  publishedAt: 2026-09-23
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: parallel-cut-research-time-and-cost-in-half-with-3fce
+  topic: Parallel cut research time and cost in half with GPT‑6 Astra
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/parallel-cuts-time-and-cost-with-astra
+  publishedAt: 2026-09-22
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: priorities-and-principles-for-effective-third-pa-60ef
+  topic: Priorities and principles for effective third party assessments
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/priorities-principles-third-party-assessments
+  publishedAt: 2026-09-22
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: higgsfield-ai-ships-new-video-features-in-a-day-8fe4
+  topic: Higgsfield AI ships new video features in a day with GPT-6 Astra
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/higgsfield-from-prompt-to-production-with-astra
+  publishedAt: 2026-09-21
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: building-standards-for-the-next-phase-of-ai-1053
+  topic: Building standards for the next phase of AI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/building-standards-next-phase-ai
+  publishedAt: 2026-09-21
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: v7-cuts-costs-78-while-boosting-accuracy-with-gp-d287
+  topic: V7 cuts costs 78% while boosting accuracy with GPT-5.6 Luna
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/v7
+  publishedAt: 2026-09-21
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: introducing-the-australian-youth-safety-blueprin-a009
+  topic: Introducing the Australian Youth Safety Blueprint
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/australian-youth-safety-blueprint
+  publishedAt: 2026-09-18
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: reimagining-advertising-with-ai-6ac2
+  topic: Reimagining advertising with AI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/reimagining-advertising-with-ai
+  publishedAt: 2026-09-16
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: hex-turns-complex-analysis-into-visual-reports-w-27cd
+  topic: Hex turns complex analysis into visual reports with GPT‑6 Astra
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/hex-gpt-6-astra
+  publishedAt: 2026-09-16
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: how-to-connect-ai-usage-to-business-value-4410
+  topic: How to connect AI usage to business value
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/how-to-connect-ai-usage-to-business-value
+  publishedAt: 2026-09-16
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: how-a-researcher-uses-codex-and-chatgpt-to-searc-3984
+  topic: How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials
+  publishedAt: 2026-09-10
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: now-everyone-can-put-data-to-work-6a88
+  topic: Now everyone can put data to work
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/put-data-to-work
+  publishedAt: 2026-09-10
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: introducing-the-agents-api-b32e
+  topic: Introducing the Agents API
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/introducing-the-agents-api
+  publishedAt: 2026-09-10
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: the-ai-policy-window-is-open-we-need-to-act-a7c1
+  topic: The AI policy window is open. We need to act.
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/ai-policy-window
+  publishedAt: 2026-09-09
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
+- slug: paul-christiano-joins-openai-foundation-board-3eb3
+  topic: Paul Christiano joins OpenAI Foundation Board
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/paul-christiano-joins-openai-foundation-board
+  publishedAt: 2026-09-09
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-14
