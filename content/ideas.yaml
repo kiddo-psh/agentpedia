@@ -2205,3 +2205,513 @@
   note: collector=blog:openai; metadata only
   score: 70
   collectedAt: 2026-12-14
+- slug: staying-in-the-loop-measuring-human-oversight-of-88f5
+  topic: "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/human-oversight-of-ai-research
+  publishedAt: 2026-12-18
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: how-a-small-wealth-firm-puts-chatgpt-codex-and-d-5bd5
+  topic: How a small wealth firm puts ChatGPT, Codex, and dots to work
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/abundance-wealth-counselors
+  publishedAt: 2026-12-18
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: perfectted-is-making-ai-everyone-s-advantage-a9e7
+  topic: PerfectTed is making AI everyone’s advantage
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/perfectted
+  publishedAt: 2026-12-17
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: how-deutsche-telekom-turns-conversation-into-con-b9e0
+  topic: How Deutsche Telekom turns conversation into connection
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/deutsche-telekom-iaw
+  publishedAt: 2026-12-16
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: how-brex-is-testing-daybreak-to-speed-up-securit-620d
+  topic: How Brex is testing Daybreak to speed up security reviews
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/brex-daybreak-security-reviews
+  publishedAt: 2026-12-16
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: ai-use-is-accelerating-so-is-the-gap-between-com-2978
+  topic: AI use is accelerating. So is the gap between companies.
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/enterprise-ai-in-2027
+  publishedAt: 2026-12-15
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: how-meesho-lets-ai-clear-low-risk-pull-requests-4e8d
+  topic: How Meesho lets AI clear low-risk pull requests
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/meesho-code-review-codex
+  publishedAt: 2026-12-15
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: is-insurance-the-answer-0765
+  topic: Is insurance the answer?
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/is-insurance-the-answer
+  publishedAt: 2026-12-14
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: how-teams-across-mixi-build-software-with-codex-be7d
+  topic: How teams across MIXI build software with Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/mixi-codex
+  publishedAt: 2026-12-14
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: ollive-ai-keeps-agents-in-check-with-the-decisio-cf43
+  topic: Ollive AI keeps agents in check with the Decisions API and Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/ollive-ai-decisions-api
+  publishedAt: 2026-12-14
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: at-coderabbit-a-designer-turns-ideas-into-softwa-5410
+  topic: At CodeRabbit, a designer turns ideas into software with Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/business/customer-stories/coderabbit-design-production-codex
+  publishedAt: 2026-12-14
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 85
+  collectedAt: 2026-12-21
+- slug: how-gpt-5-6-sol-helps-run-quantum-computing-expe-503e
+  topic: How GPT-5.6 Sol helps run quantum computing experiments
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/codex-quantum-computing-experiments
+  publishedAt: 2026-09-08
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: openai-expands-initiatives-to-support-journalism-4a36
+  topic: OpenAI expands initiatives to support journalism from classrooms to newsrooms
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms
+  publishedAt: 2026-09-08
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: funding-grants-for-new-research-into-ai-and-teen-7948
+  topic: Funding grants for new research into AI and teen development
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/teen-development-research-grants
+  publishedAt: 2026-09-08
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: 1password-increases-engineering-productivity-21-a1b7
+  topic: 1Password increases engineering productivity 21% with Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/1password
+  publishedAt: 2026-09-08
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: research-acceleration-the-view-inside-openai-3784
+  topic: "Research acceleration: The view inside OpenAI"
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/research-acceleration-view-inside-openai
+  publishedAt: 2026-09-06
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: gpt-6-astra-a-new-generation-of-intelligence-039a
+  topic: "GPT-6 Astra: A new generation of intelligence"
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/gpt-6-astra
+  publishedAt: 2026-09-03
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: safety-overview-gpt-6-astra-3921
+  topic: "Safety overview: GPT-6 Astra"
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/safety-overview-gpt-6-astra
+  publishedAt: 2026-09-03
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: how-ai-native-companies-turn-workflows-into-oper-b0cb
+  topic: How AI-native companies turn workflows into operating capability
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/ai-native-company-workflows
+  publishedAt: 2026-09-01
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: path-to-astra-critical-capabilities-and-frontier-f269
+  topic: "Path to Astra: critical capabilities and frontier safeguards"
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/path-to-astra
+  publishedAt: 2026-09-01
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: how-law-firm-gilbert-tobin-governs-and-scales-ai-330f
+  topic: How law firm Gilbert + Tobin governs and scales AI with OpenAI
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/gilbert-tobin
+  publishedAt: 2026-09-01
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: openai-supports-california-s-bill-to-advance-you-4862
+  topic: OpenAI supports California’s bill to advance youth AI safety
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/supporting-california-bill-advance-ai-youth-safety
+  publishedAt: 2026-08-31
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: polimill-builds-japan-s-next-generation-public-a-0b5a
+  topic: Polimill builds Japan's next-generation public AI infrastructure
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/polimill
+  publishedAt: 2026-08-31
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: bringing-chatgpt-for-teachers-to-more-u-s-school-fa27
+  topic: Bringing ChatGPT for Teachers to more U.S. school districts
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts
+  publishedAt: 2026-08-26
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: the-hugging-face-incident-and-the-road-ahead-34e6
+  topic: The Hugging Face incident and the road ahead
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/hugging-face-incident-and-the-road-ahead
+  publishedAt: 2026-08-26
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: how-loveholidays-is-making-everyone-a-builder-wi-76c9
+  topic: How loveholidays is making everyone a builder with Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/loveholidays
+  publishedAt: 2026-08-26
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: introducing-the-admin-plugin-for-chatgpt-work-an-33ea
+  topic: Introducing the Admin plugin for ChatGPT Work and Codex
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/introducing-admin-plugin
+  publishedAt: 2026-08-25
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: stampli-cuts-launch-hours-by-68-using-chatgpt-wo-ad89
+  topic: Stampli cuts launch hours by 68% using ChatGPT Work
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/stampli
+  publishedAt: 2026-08-20
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: offering-zero-data-retention-for-frontier-models-df8f
+  topic: Offering Zero Data Retention for frontier models
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/offering-zero-data-retention-for-frontier-models
+  publishedAt: 2026-08-19
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
+- slug: strengthening-democratic-oversight-in-national-s-f0aa
+  topic: Strengthening democratic oversight in national security
+  category: trends
+  people:
+    - OpenAI News
+  sources:
+    - https://openai.com/index/strengthening-democratic-oversight-in-national-security
+  publishedAt: 2026-08-18
+  sourceKind: blog
+  tension: OpenAI News 공식 피드에서 에이전트·보안·제품 운영과 맞물릴 수 있는 글입니다.
+  kitIdea: 사람이 shortlist할 때 키트 아이디어를 채웁니다.
+  primaryVerified: false
+  confidence: low
+  status: idea
+  note: collector=blog:openai; metadata only
+  score: 70
+  collectedAt: 2026-12-21
