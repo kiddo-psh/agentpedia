@@ -8,22 +8,22 @@ license: Proprietary (Anthropic Commercial Terms)
 repoUrl: https://github.com/anthropics/claude-code
 npmPackage: "@anthropic-ai/claude-code"
 latestVersion:
-  value: v2.1.346
-  sourceUrl: https://github.com/anthropics/claude-code/releases/tag/v2.1.346
-  asOf: 2026-12-11
+  value: v2.1.353
+  sourceUrl: https://github.com/anthropics/claude-code/releases/tag/v2.1.353
+  asOf: 2026-12-18
 pricingSummary:
   value: "Pro는 월 결제 $20(연간 선결제 시 $17/월)이고 Claude Code가 포함됩니다. Max $100/월, Ultra
     $200/월."
   sourceUrl: https://claude.com/pricing
   asOf: 2026-11-21
 npmWeeklyDownloads:
-  value: 12169028
-  sourceUrl: https://api.npmjs.org/downloads/point/2026-12-07:2026-12-13/@anthropic-ai/claude-code
-  asOf: 2026-12-13
+  value: 15149181
+  sourceUrl: https://api.npmjs.org/downloads/point/2026-12-13:2026-12-19/@anthropic-ai/claude-code
+  asOf: 2026-12-19
 githubStars:
-  value: 159249
+  value: 159920
   sourceUrl: https://api.github.com/repos/anthropics/claude-code
-  asOf: 2026-12-14
+  asOf: 2026-12-21
 # Stack Overflow 2026 results post is 2026-10-06. The data table is 65.5%; the page narrative rounds to 66%.
 surveyUsage:
   value: 65.5
